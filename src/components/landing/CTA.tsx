@@ -77,7 +77,7 @@ export default function CTA() {
           viewport={{ once: true, margin: '-80px' }}
           transition={{ duration: 0.6, delay: 0.22, ease: [0.22, 1, 0.36, 1] }}
         >
-          <Link to="/signup">
+          <Link to="/app">
             <Button
               variant="primary"
               size="lg"

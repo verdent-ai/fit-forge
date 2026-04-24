@@ -53,6 +53,10 @@ export default function Header() {
               <a
                 key={link.href}
                 href={link.href}
+                onClick={(e) => {
+                  e.preventDefault();
+                  document.getElementById(link.href.slice(1))?.scrollIntoView({ behavior: 'smooth' });
+                }}
                 className={cn(
                   'relative px-3 py-1.5 text-sm font-medium text-slate-600',
                   'transition-colors duration-200 hover:text-violet-700',
@@ -121,7 +125,11 @@ export default function Header() {
                   <a
                     key={link.href}
                     href={link.href}
-                    onClick={() => setMobileOpen(false)}
+                    onClick={(e) => {
+                      e.preventDefault();
+                      setMobileOpen(false);
+                      document.getElementById(link.href.slice(1))?.scrollIntoView({ behavior: 'smooth' });
+                    }}
                     className="px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:text-violet-700 hover:bg-violet-50 transition-colors"
                   >
                     {link.label}

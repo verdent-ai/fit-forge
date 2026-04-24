@@ -114,7 +114,7 @@ export default function Hero() {
 
               {/* CTAs */}
               <motion.div variants={itemVariants} className="flex flex-wrap gap-3 mb-10">
-                <Link to="/signup">
+                <Link to="/app">
                   <Button variant="primary" size="lg" className="gap-2 shadow-[0_8px_30px_rgba(99,102,241,0.4)]">
                     Start Free Trial
                     <ArrowRight className="w-4 h-4" />
